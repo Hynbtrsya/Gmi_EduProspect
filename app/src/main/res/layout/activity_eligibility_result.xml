@@ -1,0 +1,77 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal">
+
+        <!-- Toolbar -->
+        <androidx.appcompat.widget.Toolbar
+            android:id="@+id/toolbarResult"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            android:background="@color/colorPrimary"
+            android:titleTextColor="@android:color/white"
+            android:title="Eligibility Result"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- GMI Logo -->
+        <ImageView
+            android:id="@+id/imgGmiLogo"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:src="@drawable/gmi_logo"
+            android:contentDescription="GMI Logo"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- Eligibility Result Message -->
+        <TextView
+            android:id="@+id/tvResult"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="You Passed!"
+            android:textSize="20sp"
+            android:textColor="@color/text_primary"
+            android:layout_marginBottom="16dp"
+            android:gravity="center"/>
+
+        <!-- Eligible Courses Label -->
+        <TextView
+            android:id="@+id/tvCoursesLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Eligible Courses:"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@color/text_primary"
+            android:layout_marginBottom="8dp"
+            android:visibility="gone"/>
+
+        <!-- Eligible Courses List -->
+        <TextView
+            android:id="@+id/tvCourses"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="- Course 1\n- Course 2"
+            android:textSize="16sp"
+            android:textColor="@color/text_secondary"
+            android:layout_marginBottom="24dp"
+            android:visibility="gone"/>
+
+        <!-- Apply Now Button -->
+        <Button
+            android:id="@+id/btnApplyNow"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Apply Now"
+            android:backgroundTint="@color/colorPrimary"
+            android:textColor="@android:color/white"
+            android:visibility="gone"
+            android:padding="16dp"
+            android:textSize="18sp"/>
+    </LinearLayout>
+</ScrollView>
